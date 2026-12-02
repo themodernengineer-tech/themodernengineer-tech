@@ -105,78 +105,82 @@ have been completed and published.
 
 <img src="https://cdn.simpleicons.org/nvidia/76B900" width="36" height="36" alt="NVIDIA logo" />
 
-### 01 — COMPUTATIONAL EFFICIENCY
+### 01 — EFFICIENT AI COMPUTING
 
-### Efficient AI Systems & Accelerated Computing
+### Efficient AI Computing & Systems
 
-*How can AI workloads execute more efficiently?*
+*How can AI workloads run faster and use computing resources more effectively?*
 
-Exploring hardware, memory systems, and AI workload performance.
+Exploring computational efficiency, GPU architecture, CUDA, model optimization, scalability, and system reliability.
 
 **Research Focus**
 
-<img src="https://img.shields.io/badge/GPU%20Architecture-0A7EA4?style=flat-square" />
-<img src="https://img.shields.io/badge/Memory%20Systems-0A7EA4?style=flat-square" />
-<img src="https://img.shields.io/badge/Model%20Inference-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/GPU%20Architecture-0A7EA4?style=flat-square" alt="GPU Architecture" />
+<img src="https://img.shields.io/badge/CUDA-0A7EA4?style=flat-square" alt="CUDA" />
+<img src="https://img.shields.io/badge/Model%20Optimization-0A7EA4?style=flat-square" alt="Model Optimization" />
+<img src="https://img.shields.io/badge/Scalability%20%26%20Reliability-0A7EA4?style=flat-square" alt="Scalability and Reliability" />
 
 </td>
     <td width="50%" valign="top" align="center">
 
-<img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="36" height="36" alt="Kubernetes logo" />
+<img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="36" height="36" alt="LangChain logo" />
 
-### 02 — SYSTEM SCALABILITY
+### 02 — AI AGENTS & AUTOMATION
 
-### Distributed AI Systems & Infrastructure
+### AI Agents & Workflow Automation
 
-*How can AI systems scale efficiently?*
+*How can AI systems use tools and coordinate tasks to automate useful workflows?*
 
-Investigating distributed AI workloads, serving, and infrastructure.
+Exploring AI agents, tool use, workflow automation, and integration with applications and services.
 
 **Research Focus**
 
-<img src="https://img.shields.io/badge/Distributed%20Computing-0A7EA4?style=flat-square" />
-<img src="https://img.shields.io/badge/GPU%20Scheduling-0A7EA4?style=flat-square" />
-<img src="https://img.shields.io/badge/Model%20Serving-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/AI%20Agents-0A7EA4?style=flat-square" alt="AI Agents" />
+<img src="https://img.shields.io/badge/Tool%20Use-0A7EA4?style=flat-square" alt="Tool Use" />
+<img src="https://img.shields.io/badge/Workflow%20Automation-0A7EA4?style=flat-square" alt="Workflow Automation" />
+<img src="https://img.shields.io/badge/AI%20Integration-0A7EA4?style=flat-square" alt="AI Integration" />
 
 </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
 
-<img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/svgs/solid/shield-halved.svg" width="36" height="36" alt="Shield icon" />
+<img src="https://cdn.simpleicons.org/ros/22314E" width="36" height="36" alt="ROS logo" />
 
-### 03 — SYSTEM RELIABILITY
+### 03 — ROBOTICS & EMBODIED AI
 
-### Reliable, Safe & Resource-Efficient AI
+### Robotics & Simulation for Embodied AI
 
-*How can AI systems become dependable and resource-aware?*
+*How can AI perceive, reason, and act in simulated and physical environments?*
 
-Studying agent evaluation, secure execution, observability, and resource use.
+Exploring robotics, simulation environments, and AI systems that interact with the physical world.
 
 **Research Focus**
 
-<img src="https://img.shields.io/badge/Agent%20Evaluation-0A7EA4?style=flat-square" />
-<img src="https://img.shields.io/badge/Secure%20Execution-0A7EA4?style=flat-square" />
-<img src="https://img.shields.io/badge/Resource%20Efficiency-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/Robotics-0A7EA4?style=flat-square" alt="Robotics" />
+<img src="https://img.shields.io/badge/Simulation-0A7EA4?style=flat-square" alt="Simulation" />
+<img src="https://img.shields.io/badge/Embodied%20AI-0A7EA4?style=flat-square" alt="Embodied AI" />
+<img src="https://img.shields.io/badge/Physical%20AI-0A7EA4?style=flat-square" alt="Physical AI" />
 
 </td>
     <td width="50%" valign="top" align="center">
 
-<img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/svgs/solid/robot.svg" width="36" height="36" alt="Robot icon" />
+<img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/svgs/solid/shield-halved.svg" width="36" height="36" alt="Shield icon" />
 
-### 04 — PHYSICAL AI
+### 04 — AI SECURITY & GOVERNANCE
 
-### Robotics Simulation & Physical AI
+### AI Safety, Security & Governance
 
-*How can AI perceive and act in physical environments?*
+*How can AI systems be made safer, more secure, and responsibly deployed?*
 
-Exploring robotics, simulation, and embodied AI systems.
+Exploring AI robustness, security risks, governance practices, and risk management across the AI lifecycle.
 
 **Research Focus**
 
-<img src="https://img.shields.io/badge/Robotics-0A7EA4?style=flat-square" />
-<img src="https://img.shields.io/badge/Simulation-0A7EA4?style=flat-square" />
-<img src="https://img.shields.io/badge/Embodied%20AI-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/AI%20Security-0A7EA4?style=flat-square" alt="AI Security" />
+<img src="https://img.shields.io/badge/AI%20Safety-0A7EA4?style=flat-square" alt="AI Safety" />
+<img src="https://img.shields.io/badge/Governance-0A7EA4?style=flat-square" alt="Governance" />
+<img src="https://img.shields.io/badge/Risk%20Management-0A7EA4?style=flat-square" alt="Risk Management" />
 
 </td>
   </tr>
