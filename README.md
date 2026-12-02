@@ -96,111 +96,95 @@ have been completed and published.
 ===========================================================
 -->
 
+
 ## 🔬 Research Interests
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
 
-<sub>PRIMARY RESEARCH DIRECTION</sub>
+<img src="https://cdn.simpleicons.org/nvidia/76B900" width="36" height="36" alt="NVIDIA logo" />
 
-<h2>Efficient & Reliable AI Systems</h2>
+### 01 — COMPUTATIONAL EFFICIENCY
 
-Exploring the computational and engineering challenges behind modern intelligence.
+### Efficient AI Systems & Accelerated Computing
 
-![Efficiency](https://img.shields.io/badge/EFFICIENCY-061826?style=for-the-badge&logo=nvidia&logoColor=22D3EE)
-![Scalability](https://img.shields.io/badge/SCALABILITY-061826?style=for-the-badge&logo=kubernetes&logoColor=22D3EE)
-![Reliability](https://img.shields.io/badge/RELIABILITY-061826?style=for-the-badge&logo=opentelemetry&logoColor=22D3EE)
-![Sustainability](https://img.shields.io/badge/SUSTAINABILITY-061826?style=for-the-badge&logo=leaflet&logoColor=22D3EE)
+*How can AI workloads execute more efficiently?*
 
-</div>
+Exploring hardware, memory systems, and AI workload performance.
 
-<br/>
+**Research Focus**
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<div align="right"><sub>01 — COMPUTATIONAL EFFICIENCY</sub></div>
-<div align="center">
-<img src="https://cdn.simpleicons.org/nvidia/22D3EE" width="70" alt="Accelerated Computing"/>
-<h3>Efficient AI Systems & Accelerated Computing</h3>
-<em>How can AI workloads execute more efficiently?</em>
-</div>
-<br/>
-Exploring the interaction between computational hardware, memory systems, and AI workloads.
-<br/><br/>
-<strong>Research Focus</strong>
-<br/><br/>
-<img src="https://img.shields.io/badge/GPU_Architecture-103247?style=flat-square" alt="GPU Architecture"/>
-<img src="https://img.shields.io/badge/Memory_Systems-103247?style=flat-square" alt="Memory Systems"/>
-<img src="https://img.shields.io/badge/Model_Inference-103247?style=flat-square" alt="Model Inference"/>
-<img src="https://img.shields.io/badge/Performance_Optimization-103247?style=flat-square" alt="Performance Optimization"/>
-<br/><br/>
+<img src="https://img.shields.io/badge/GPU%20Architecture-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/Memory%20Systems-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/Model%20Inference-0A7EA4?style=flat-square" />
+
 </td>
-<td width="50%" valign="top">
-<div align="right"><sub>02 — SYSTEM SCALABILITY</sub></div>
-<div align="center">
-<img src="https://cdn.simpleicons.org/kubernetes/22D3EE" width="70" alt="Distributed AI Infrastructure"/>
-<h3>Distributed AI Systems & Infrastructure</h3>
-<em>How can AI systems scale efficiently?</em>
-</div>
-<br/>
-Investigating the execution, coordination, and management of large-scale AI workloads.
-<br/><br/>
-<strong>Research Focus</strong>
-<br/><br/>
-<img src="https://img.shields.io/badge/Distributed_Computing-103247?style=flat-square" alt="Distributed Computing"/>
-<img src="https://img.shields.io/badge/GPU_Scheduling-103247?style=flat-square" alt="GPU Scheduling"/>
-<img src="https://img.shields.io/badge/Model_Serving-103247?style=flat-square" alt="Model Serving"/>
-<img src="https://img.shields.io/badge/AI_Platforms-103247?style=flat-square" alt="AI Platforms"/>
-<br/><br/>
+    <td width="50%" valign="top" align="center">
+
+<img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="36" height="36" alt="Kubernetes logo" />
+
+### 02 — SYSTEM SCALABILITY
+
+### Distributed AI Systems & Infrastructure
+
+*How can AI systems scale efficiently?*
+
+Investigating distributed AI workloads, serving, and infrastructure.
+
+**Research Focus**
+
+<img src="https://img.shields.io/badge/Distributed%20Computing-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/GPU%20Scheduling-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/Model%20Serving-0A7EA4?style=flat-square" />
+
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<div align="right"><sub>03 — SYSTEM RELIABILITY</sub></div>
-<div align="center">
-<img src="https://cdn.simpleicons.org/langgraph/22D3EE" width="70" alt="AI Safety and Reliability"/>
-<h3>AI Safety, Reliability & Agentic Systems</h3>
-<em>How can AI systems become more dependable?</em>
-</div>
-<br/>
-Exploring the operational behavior, evaluation, and secure execution of intelligent systems.
-<br/><br/>
-<strong>Research Focus</strong>
-<br/><br/>
-<img src="https://img.shields.io/badge/Agent_Evaluation-103247?style=flat-square" alt="Agent Evaluation"/>
-<img src="https://img.shields.io/badge/Secure_Execution-103247?style=flat-square" alt="Secure Execution"/>
-<img src="https://img.shields.io/badge/Observability-103247?style=flat-square" alt="Observability"/>
-<img src="https://img.shields.io/badge/Failure_Analysis-103247?style=flat-square" alt="Failure Analysis"/>
-<br/><br/>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+
+<img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/svgs/solid/shield-halved.svg" width="36" height="36" alt="Shield icon" />
+
+### 03 — SYSTEM RELIABILITY
+
+### Reliable, Safe & Resource-Efficient AI
+
+*How can AI systems become dependable and resource-aware?*
+
+Studying agent evaluation, secure execution, observability, and resource use.
+
+**Research Focus**
+
+<img src="https://img.shields.io/badge/Agent%20Evaluation-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/Secure%20Execution-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/Resource%20Efficiency-0A7EA4?style=flat-square" />
+
 </td>
-<td width="50%" valign="top">
-<div align="right"><sub>04 — RESOURCE SUSTAINABILITY</sub></div>
-<div align="center">
-<img src="https://cdn.simpleicons.org/leaflet/22D3EE" width="70" alt="Sustainable AI"/>
-<h3>Sustainable & Resource-Efficient AI</h3>
-<em>How can AI reduce its computational footprint?</em>
-</div>
-<br/>
-Investigating the relationship between AI performance, energy consumption, and resource utilization.
-<br/><br/>
-<strong>Research Focus</strong>
-<br/><br/>
-<img src="https://img.shields.io/badge/Energy_Aware_Computing-103247?style=flat-square" alt="Energy-Aware Computing"/>
-<img src="https://img.shields.io/badge/Resource_Optimization-103247?style=flat-square" alt="Resource Optimization"/>
-<img src="https://img.shields.io/badge/Inference_Economics-103247?style=flat-square" alt="Inference Economics"/>
-<img src="https://img.shields.io/badge/Green_AI-103247?style=flat-square" alt="Green AI"/>
-<br/><br/>
+    <td width="50%" valign="top" align="center">
+
+<img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/svgs/solid/robot.svg" width="36" height="36" alt="Robot icon" />
+
+### 04 — PHYSICAL AI
+
+### Robotics Simulation & Physical AI
+
+*How can AI perceive and act in physical environments?*
+
+Exploring robotics, simulation, and embodied AI systems.
+
+**Research Focus**
+
+<img src="https://img.shields.io/badge/Robotics-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/Simulation-0A7EA4?style=flat-square" />
+<img src="https://img.shields.io/badge/Embodied%20AI-0A7EA4?style=flat-square" />
+
 </td>
-</tr>
+  </tr>
 </table>
 
-<div align="center">
-
-<sub>SCIENTIFIC CURIOSITY · TECHNICAL INVESTIGATION · ENGINEERING APPLICATION</sub>
-
-</div>
-
 ---
+
+
 
 ## ⚙️ Engineering Ecosystem
 
