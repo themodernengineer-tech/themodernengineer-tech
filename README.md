@@ -26,6 +26,7 @@ Exploring the engineering foundations of AI systems, accelerated computing, and 
 
 ---
 
+
 ## 🧪 Research & Engineering Portfolio
 
 A growing collection of focused investigations, technical writing, architectural studies, and practical engineering implementations.
@@ -39,7 +40,7 @@ A growing collection of focused investigations, technical writing, architectural
 <br/><br/>
 Controlled experiments, performance benchmarks, research reproductions, and quantitative analysis.
 <br/><br/>
-<code>ExperimentAtlas</code>
+<a href="https://github.com/themodernengineer-tech/ExperimentAtlas"><strong>ExperimentAtlas ↗</strong></a>
 </td>
 <td width="25%" align="center" valign="top">
 <img src="https://cdn.simpleicons.org/readthedocs/22D3EE" width="75" alt="Technical Articles"/>
@@ -48,7 +49,7 @@ Controlled experiments, performance benchmarks, research reproductions, and quan
 <br/><br/>
 Micro-research studies, literature reviews, emerging AI concepts, and independent technical analysis.
 <br/><br/>
-<code>IntelligenceNotes</code>
+<a href="https://github.com/themodernengineer-tech/IntelligenceNotes"><strong>IntelligenceNotes ↗</strong></a>
 </td>
 <td width="25%" align="center" valign="top">
 <img src="https://cdn.simpleicons.org/diagramsdotnet/22D3EE" width="75" alt="Systems Architecture"/>
@@ -57,7 +58,7 @@ Micro-research studies, literature reviews, emerging AI concepts, and independen
 <br/><br/>
 System designs, infrastructure architectures, computational workflows, and engineering trade-offs.
 <br/><br/>
-<code>SystemBlueprints</code>
+<a href="https://github.com/themodernengineer-tech/SystemBlueprints"><strong>SystemBlueprints ↗</strong></a>
 </td>
 <td width="25%" align="center" valign="top">
 <img src="https://cdn.simpleicons.org/github/22D3EE" width="75" alt="Applied Engineering"/>
@@ -70,6 +71,7 @@ Practical implementations addressing challenges in AI infrastructure, platforms,
 </td>
 </tr>
 </table>
+
 
 ---
 
