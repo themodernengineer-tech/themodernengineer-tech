@@ -289,81 +289,122 @@ A structured ecosystem connecting technical foundations with practical engineeri
 </tr>
 </table>
 
+
+
 ### 🛠️ Practical Engineering Labs
 
-#### Infrastructure & Platform Engineering
+Developing practical engineering capabilities through hands-on implementation, experimentation, performance optimization, and troubleshooting across computing, infrastructure, intelligent systems, and AI reliability.
+
+#### Programming & Infrastructure Engineering
 
 <table width="100%">
 <tr>
 <td width="25%" align="center" valign="top">
-<img src="https://cdn.simpleicons.org/linux/FCC624" width="76" alt="Linux"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="76" alt="Python"/>
+<h3>Python</h3>
+Programming · ML · AI Development
+<br/>
+<code>python-learning-lab</code>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="76" alt="Linux"/>
 <h3>Linux</h3>
-<sub>System Administration · Shell · Networking</sub>
-<br/><br/>
+Systems · Shell · Networking
+<br/>
 <a href="https://github.com/themodernengineer-tech/linux-learning-lab"><strong>linux-learning-lab ↗</strong></a>
 </td>
 <td width="25%" align="center" valign="top">
-<img src="https://cdn.simpleicons.org/docker/2496ED" width="76" alt="Docker"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="76" alt="Docker"/>
 <h3>Docker</h3>
-<sub>Containers · Images · Deployment</sub>
-<br/><br/>
+Containers · Images · Deployment
+<br/>
 <code>docker-learning-lab</code>
 </td>
 <td width="25%" align="center" valign="top">
-<img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="76" alt="Kubernetes"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" width="76" alt="Kubernetes"/>
 <h3>Kubernetes</h3>
-<sub>Orchestration · Scaling · Scheduling</sub>
-<br/><br/>
+Orchestration · Scaling · Scheduling
+<br/>
 <code>kubernetes-learning-lab</code>
-</td>
-<td width="25%" align="center" valign="top">
-<img src="https://cdn.simpleicons.org/terraform/844FBA" width="76" alt="Terraform"/>
-<h3>Terraform</h3>
-<sub>Infrastructure as Code · Automation</sub>
-<br/><br/>
-<code>terraform-learning-lab</code>
 </td>
 </tr>
 </table>
 
-#### AI Engineering
+#### AI Computing & Platform Engineering
+
+<table width="100%">
+<tr>
+<td width="25%" align="center" valign="top">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" width="76" alt="Terraform"/>
+<h3>Terraform</h3>
+Infrastructure as Code · Automation
+<br/>
+<code>terraform-learning-lab</code>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://cdn.simpleicons.org/nvidia/76B900" width="76" alt="NVIDIA CUDA"/>
+<h3>CUDA</h3>
+GPU Programming · Parallel Computing · Acceleration
+<br/>
+<code>cuda-learning-lab</code>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-only-light.png" width="76" alt="vLLM"/>
+<h3>Model Serving</h3>
+vLLM · NVIDIA Triton · ONNX Runtime
+<br/>
+<code>model-serving-lab</code>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="https://cdn.simpleicons.org/mlflow/0194E2" width="76" alt="MLflow"/>
+<h3>MLOps</h3>
+Model Lifecycle · CI/CD · Observability
+<br/>
+<code>mlops-learning-lab</code>
+</td>
+</tr>
+</table>
+
+#### Intelligent Systems & AI Reliability
 
 <table width="100%">
 <tr>
 <td width="25%" align="center" valign="top">
 <img src="https://cdn.simpleicons.org/langchain/22D3EE" width="76" alt="LangChain"/>
 <h3>LangChain</h3>
-<sub>LLM Integration · Chains · Tools</sub>
-<br/><br/>
-<code>langchain-learning-lab</code>
+LangChain · LangGraph · LangSmith
+<br/>
+<a href="https://github.com/themodernengineer-tech/langchain-learning-lab"><strong>langchain-learning-lab ↗</strong></a>
 </td>
 <td width="25%" align="center" valign="top">
-<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="76" alt="RAG Systems"/>
-<h3>RAG Systems</h3>
-<sub>Embeddings · Retrieval · Grounding</sub>
-<br/><br/>
-<code>rag-learning-lab</code>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="76" alt="PostgreSQL"/>
+<h3>Data Engineering</h3>
+PostgreSQL · Redis · Qdrant
+<br/>
+<code>data-engineering-lab</code>
 </td>
 <td width="25%" align="center" valign="top">
-<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="76" alt="Vector Databases"/>
-<h3>Vector Databases</h3>
-<sub>Indexing · Similarity Search · Retrieval</sub>
-<br/><br/>
-<code>vector-db-learning-lab</code>
+<img src="https://cdn.simpleicons.org/ros/22D3EE" width="76" alt="ROS"/>
+<h3>Robotics & Simulation</h3>
+ROS 2 · Gazebo · Isaac Sim
+<br/>
+<code>robotics-learning-lab</code>
 </td>
 <td width="25%" align="center" valign="top">
-<img src="https://cdn.simpleicons.org/langgraph/22D3EE" width="76" alt="Agentic AI"/>
-<h3>Agentic AI</h3>
-<sub>Agents · Workflows · Orchestration</sub>
-<br/><br/>
-<code>agentic-ai-learning-lab</code>
+<img src="https://cdn.simpleicons.org/owasp/22D3EE" width="76" alt="OWASP"/>
+<h3>AI Security</h3>
+Safety · Security · Governance
+<br/>
+<code>ai-security-learning-lab</code>
 </td>
 </tr>
 </table>
 
 <div align="center">
+<sub><strong>COMPUTE → INFRASTRUCTURE → INTELLIGENCE → TRUST</strong></sub>
+</div>
 
-<sub>KNOWLEDGE → IMPLEMENTATION → ENGINEERING</sub>
+---
 
 </div>
 
