@@ -410,11 +410,40 @@ Safety · Security · Governance
 
 ---
 
+
 ## 🏅 Certifications & Professional Development
 
 Structured professional development across artificial intelligence, accelerated computing, cloud infrastructure, and platform engineering.
 
 ### Earned Certifications
+
+<table width="100%">
+<tr>
+<td width="20%" align="center" valign="middle">
+<img src="./assets/aws-certified-ai-practitioner.png" width="120" alt="AWS Certified AI Practitioner"/>
+</td>
+<td width="80%" valign="middle">
+<h3>AWS Certified AI Practitioner</h3>
+<strong>Amazon Web Services (AWS)</strong>
+<br/><br/>
+<img src="https://img.shields.io/badge/Status-Certified-238636?style=flat-square"/>
+<img src="https://img.shields.io/badge/Exam-AIF--C01-0A7EA4?style=flat-square"/>
+<img src="https://img.shields.io/badge/Level-Foundational-0A7EA4?style=flat-square"/>
+<br/><br/>
+Artificial Intelligence · Machine Learning · Generative AI · Responsible AI · AWS AI Services
+<br/><br/>
+<a href="YOUR_CREDLY_CREDENTIAL_URL"><strong>Verify Credential ↗</strong></a>
+</td>
+</tr>
+</table>
+
+
+
+
+
+
+
+
 
 <!--
 Add earned certifications with official badges and
@@ -437,9 +466,7 @@ credential verification links using the template below.
 </table>
 -->
 
-*Verified credentials will be listed here as they are earned.*
 
-### Currently Pursuing
 
 <!--
 Add only certifications you are actively preparing for.
@@ -449,53 +476,6 @@ Add only certifications you are actively preparing for.
 | Certification Name | Organization | Technical Domain |
 -->
 
----
-
-## 💻 Technology Stack
-
-Technologies being explored and applied throughout my research and engineering journey.
-
-<div align="center">
-
-<strong>Programming & Accelerated Computing</strong>
-
-![Python](https://img.shields.io/badge/Python-061826?style=for-the-badge&logo=python&logoColor=22D3EE)
-![Linux](https://img.shields.io/badge/Linux-061826?style=for-the-badge&logo=linux&logoColor=22D3EE)
-![NVIDIA](https://img.shields.io/badge/NVIDIA-061826?style=for-the-badge&logo=nvidia&logoColor=22D3EE)
-![CUDA](https://img.shields.io/badge/CUDA-061826?style=for-the-badge&logo=nvidia&logoColor=22D3EE)
-
-<strong>Cloud & Infrastructure Engineering</strong>
-
-![AWS](https://img.shields.io/badge/AWS-061826?style=for-the-badge&logo=amazonwebservices&logoColor=22D3EE)
-![Docker](https://img.shields.io/badge/Docker-061826?style=for-the-badge&logo=docker&logoColor=22D3EE)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-061826?style=for-the-badge&logo=kubernetes&logoColor=22D3EE)
-![Terraform](https://img.shields.io/badge/Terraform-061826?style=for-the-badge&logo=terraform&logoColor=22D3EE)
-
-<strong>Artificial Intelligence & Machine Learning</strong>
-
-![PyTorch](https://img.shields.io/badge/PyTorch-061826?style=for-the-badge&logo=pytorch&logoColor=22D3EE)
-![NumPy](https://img.shields.io/badge/NumPy-061826?style=for-the-badge&logo=numpy&logoColor=22D3EE)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-061826?style=for-the-badge&logo=scikitlearn&logoColor=22D3EE)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-061826?style=for-the-badge&logo=huggingface&logoColor=22D3EE)
-![LangChain](https://img.shields.io/badge/LangChain-061826?style=for-the-badge&logo=langchain&logoColor=22D3EE)
-![LangGraph](https://img.shields.io/badge/LangGraph-061826?style=for-the-badge&logo=langgraph&logoColor=22D3EE)
-
-<strong>MLOps & Observability</strong>
-
-![MLflow](https://img.shields.io/badge/MLflow-061826?style=for-the-badge&logo=mlflow&logoColor=22D3EE)
-![Prometheus](https://img.shields.io/badge/Prometheus-061826?style=for-the-badge&logo=prometheus&logoColor=22D3EE)
-![Grafana](https://img.shields.io/badge/Grafana-061826?style=for-the-badge&logo=grafana&logoColor=22D3EE)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-061826?style=for-the-badge&logo=opentelemetry&logoColor=22D3EE)
-
-<strong>Development & Research Tools</strong>
-
-![Git](https://img.shields.io/badge/Git-061826?style=for-the-badge&logo=git&logoColor=22D3EE)
-![GitHub](https://img.shields.io/badge/GitHub-061826?style=for-the-badge&logo=github&logoColor=22D3EE)
-![VS Code](https://img.shields.io/badge/VS_Code-061826?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-061826?style=for-the-badge&logo=jupyter&logoColor=22D3EE)
-![Markdown](https://img.shields.io/badge/Markdown-061826?style=for-the-badge&logo=markdown&logoColor=22D3EE)
-
-</div>
 
 ---
 
@@ -507,27 +487,28 @@ Technologies being explored and applied throughout my research and engineering j
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-061826?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/themodernengineer-tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-061826?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/kartik-saroop-6062b8424/)
+[![Gmail](https://img.shields.io/badge/Gmail-061826?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:kartiksaroop1992@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-061826?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/themodernengineer.tech/)
 [![DailyEpoch](https://img.shields.io/badge/DailyEpoch-061826?style=for-the-badge&logo=gitbook&logoColor=22D3EE)](https://github.com/themodernengineer-tech/DailyEpoch)
+
+</div>
+
 
 <!--
 Add verified LinkedIn, Instagram, and professional email links here.
 -->
 
+<div align="center">
+
 <br/>
 
 Open to research discussions, technical collaboration, and opportunities to contribute to AI systems and infrastructure engineering.
 
-<br/>
-
-**Research · Experimentation · Engineering · Continuous Learning**
-
-<br/>
-
-<em>Building the systems beneath intelligence.</em>
-
 <br/><br/>
 
 ![The Modern Engineer](https://img.shields.io/badge/THE_MODERN_ENGINEER-061826?style=for-the-badge)
+
+</div>
 
 </div>
